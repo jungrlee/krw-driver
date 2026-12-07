@@ -1,17 +1,17 @@
 # USD/KRW Driver Note — 2026-12-04
 
-USD/KRW fell 0.31% to 1,321.4 on 04 Dec 2026. The driver model attributes Dollar bloc +0.14pp, Korean equities +0.26pp, Oil +0.01pp; -0.72pp is unexplained (KRW-specific flows or positioning). Largest single bucket: **Unexplained (KRW-specific)**.
+USD/KRW fell 0.70% to 1,316.4 on 04 Dec 2026. The driver model attributes Dollar bloc +0.13pp, Korean equities +0.26pp, Oil +0.01pp; -1.09pp is unexplained (KRW-specific flows or positioning). Largest single bucket: **Unexplained (KRW-specific)**.
 
 ## Key levels
 
 | Level | Value |
 |---|---|
-| Last | 1,321.4 |
-| 1-day change | -0.31% (z = -0.5 vs 60d vol) |
-| 20d / 60d moving average | 1,336.5 / 1,342.7 |
-| 1-month range | 1,321.4 – 1,362.7 |
-| 3-month range | 1,321.4 – 1,384.9 |
-| 20d realised vol (annualised) | 7.4% |
+| Last | 1,316.4 |
+| 1-day change | -0.70% (z = -1.1 vs 60d vol) |
+| 20d / 60d moving average | 1,336.2 / 1,342.7 |
+| 1-month range | 1,316.4 – 1,362.7 |
+| 3-month range | 1,316.4 – 1,384.9 |
+| 20d realised vol (annualised) | 7.7% |
 
 ![USD/KRW](img/2026-12-04_price.png)
 
@@ -19,11 +19,11 @@ USD/KRW fell 0.31% to 1,321.4 on 04 Dec 2026. The driver model attributes Dollar
 
 | Bucket | Last day | Last 20 days (cumulative) |
 |---|---|---|
-| Dollar bloc | +0.14pp | +2.79pp |
+| Dollar bloc | +0.13pp | +2.78pp |
 | Korean equities | +0.26pp | +0.03pp |
 | Oil | +0.01pp | +0.04pp |
-| Unexplained (KRW-specific) | -0.72pp | -4.26pp |
-| **Actual USD/KRW move** | **-0.31%** | **-1.40%** |
+| Unexplained (KRW-specific) | -1.09pp | -4.64pp |
+| **Actual USD/KRW move** | **-0.70%** | **-1.78%** |
 
 ![Attribution](img/2026-12-04_attribution.png)
 
@@ -33,10 +33,10 @@ Rolling 120-day betas (point in time). Full-sample betas use Newey-West (HAC) t-
 
 | Driver | Rolling beta (now) | Full-sample beta | t-stat |
 |---|---|---|---|
-| US Dollar Index (% per 1%) | +0.635 | +0.511 | +12.7 |
-| USD/CNH (offshore yuan) (% per 1%) | -0.452 | +0.412 | +6.9 |
-| KOSPI index (% per 1%) | -0.049 | -0.060 | -7.1 |
-| Brent crude (front month) (% per 1%) | -0.004 | -0.004 | -0.6 |
+| US Dollar Index (% per 1%) | +0.632 | +0.511 | +12.7 |
+| USD/CNH (offshore yuan) (% per 1%) | -0.464 | +0.412 | +6.9 |
+| KOSPI index (% per 1%) | -0.048 | -0.060 | -7.0 |
+| Brent crude (front month) (% per 1%) | -0.003 | -0.004 | -0.6 |
 
 ![Rolling betas](img/2026-12-04_betas.png)
 
